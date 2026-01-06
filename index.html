@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plano Completo — Janeiro/2026 (07 ao fim do mês) • Vídeos + Lives (Seg–Sex)</title>
+  <style>
+    :root{
+      --bg1:#fff1f7; --bg2:#ffe4f0; --card:#ffffff;
+      --text:#2a1b24; --muted:#6b4b5e; --line:rgba(44,17,33,.10);
+      --pink:#ff4fa3; --pink2:#ff86c3; --rose:#b1005a;
+      --shadow:0 12px 30px rgba(60,20,40,.12);
+      --shadow2:0 10px 20px rgba(60,20,40,.10);
+      --chip:rgba(255,79,163,.10);
+      --ok:rgba(16,185,129,.12);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue";
+      color:var(--text);
+      background:
+        radial-gradient(900px 500px at 12% 8%, rgba(255,79,163,.18), transparent 60%),
+        radial-gradient(900px 500px at 88% 12%, rgba(255,134,195,.18), transparent 60%),
+        linear-gradient(180deg,var(--bg1),var(--bg2));
+      padding:24px;
+    }
+    .wrap{max-width:1100px;margin:0 auto;display:grid;gap:14px}
+
+    header.hero{
+      background:linear-gradient(135deg,rgba(255,79,163,.14),rgba(255,134,195,.18));
+      border:1px solid var(--line);
+      border-radius:18px;
+      box-shadow:var(--shadow);
+      padding:18px;
+      overflow:hidden;
+      position:relative;
+    }
+    h1{margin:0;font-size:18px}
+    .sub{margin:8px 0 0;color:var(--muted);font-size:13px;line-height:1.6;max-width:980px}
+
+    .topbar{
+      display:flex; flex-wrap:wrap; gap:10px;
+      margin-top:12px; align-items:center; justify-content:space-between;
+    }
+    .nav{display:flex; flex-wrap:wrap; gap:10px;}
+    .btn{
+      display:inline-flex; align-items:center; gap:8px;
+      text-decoration:none; font-size:12px;
+      padding:8px 10px; border-radius:999px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.65);
+      color:var(--rose);
+      font-weight:800;
+      box-shadow:var(--shadow2);
+    }
+    .btn:hover{filter:brightness(.98);text-decoration:underline}
+    .tag{
+      display:inline-flex;align-items:center;gap:8px;
+      font-size:12px;padding:8px 10px;border-radius:999px;
+      border:1px solid var(--line);background:rgba(255,255,255,.65);
+      color:var(--text); box-shadow:var(--shadow2);
+      white-space:nowrap;
+    }
+    .dot{width:9px;height:9px;border-radius:50%;background:var(--pink);display:inline-block}
+
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:18px;
+      box-shadow:var(--shadow2);
+      overflow:hidden;
+    }
+    .head{
+      padding:12px 14px;
+      border-bottom:1px solid var(--line);
+      background:linear-gradient(90deg,rgba(255,79,163,.10),rgba(255,134,195,.12));
+      display:flex; gap:10px; align-items:center; justify-content:space-between; flex-wrap:wrap;
+    }
+    .head h2{margin:0;font-size:14px;color:var(--rose)}
+    .pill{
+      display:inline-flex;align-items:center;gap:8px;
+      font-size:12px;padding:6px 10px;border-radius:999px;
+      border:1px solid var(--line);background:var(--chip);
+      white-space:nowrap;height:fit-content;
+    }
+    .content{padding:14px}
+
+    .note{
+      border-left:4px solid var(--pink);
+      background:rgba(255,79,163,.08);
+      padding:10px 12px;
+      border-radius:14px;
+      color:var(--muted);
+      font-size:12.5px;
+      line-height:1.6;
+      margin-top:12px;
+    }
+    .ok{ border-left:4px solid #10b981; background:var(--ok); }
+    .highlight{color:var(--rose);font-weight:900}
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      font-size:13px;
+      overflow:hidden;
+    }
+    th, td{
+      padding:12px 14px;
+      border-bottom:1px solid var(--line);
+      vertical-align:top;
+    }
+    th{
+      text-align:left;
+      color:var(--muted);
+      font-size:12px;
+      letter-spacing:.2px;
+      background:rgba(255,79,163,.06);
+      position:sticky;
+      top:0;
+      z-index:1;
+    }
+    tr:last-child td{border-bottom:none}
+
+    details{
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:10px 12px;
+      background:linear-gradient(180deg,rgba(255,79,163,.06),rgba(255,134,195,.08));
+      margin-top:10px;
+    }
+    summary{
+      cursor:pointer;
+      font-weight:900;
+      color:var(--rose);
+      list-style:none;
+    }
+    summary::-webkit-details-marker{display:none}
+    .roteiro{
+      margin-top:10px;
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.65;
+    }
+    .lbl{
+      display:inline-block;
+      font-size:11px;
+      text-transform:uppercase;
+      letter-spacing:.2px;
+      background:rgba(255,79,163,.08);
+      border:1px solid var(--line);
+      padding:4px 8px;border-radius:999px;
+      margin:0 8px 8px 0;
+      color:var(--rose);
+      font-weight:900;
+    }
+
+    footer{
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.7;
+      padding:10px 2px;
+    }
+    .anchor{scroll-margin-top:16px;}
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <!-- HERO / NAV -->
+    <header class="hero">
+      <h1>Plano Completo — Janeiro/2026 • 07 ao fim do mês • Seg–Sex</h1>
+      <p class="sub">
+        Regras: <span class="highlight">1 vídeo por dia (Seg–Sex)</span> + <span class="highlight">live diária (Seg–Sex)</span>,
+        com <span class="highlight">intercalação</span>: quem posta o vídeo no dia, a outra faz a live.
+        Bonificação: <span class="highlight">fixa R$ 300</span> (sem bônus por views).
+      </p>
+
+      <div class="topbar">
+        <div class="nav">
+          <a class="btn" href="#bonificacao">💗 Bonificação</a>
+          <a class="btn" href="#agenda">📅 Agenda</a>
+          <a class="btn" href="#roteiros">🎬 Roteiros</a>
+        </div>
+        <span class="tag"><span class="dot"></span> Seg–Sex • Vídeo + Live todos os dias • 07–31/01</span>
+      </div>
+    </header>
+
+    <!-- ===================== BONIFICAÇÃO ===================== -->
+    <section id="bonificacao" class="card anchor">
+      <div class="head">
+        <h2>Política de Bonificação — TikTok (Bia & Lourena)</h2>
+        <span class="pill">Bonificação fixa</span>
+      </div>
+
+      <div class="content">
+        <p class="sub" style="margin:0">
+          <span class="highlight">Bonificação fixa mensal = R$ 300</span> para cada colaboradora.
+          Pagamento no fechamento do mês, mediante cumprimento do cronograma e padrão de qualidade.
+        </p>
+
+        <div class="note ok">
+          <strong>Resumo:</strong> sem bônus por views/viral — apenas a bonificação fixa mensal.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== AGENDA (SEM MARCAÇÃO) ===================== -->
+    <section id="agenda" class="card anchor">
+      <div class="head">
+        <h2>Agenda (07/01/2026 até 31/01/2026) — somente Seg–Sex</h2>
+        <span class="pill">Sem marcação no HTML</span>
+      </div>
+
+      <div class="content">
+        <div class="note">
+          <strong>Regra de intercalação:</strong> quem posta o vídeo no dia, a <strong>outra</strong> faz a <strong>live</strong>.
+          (Ou seja: <strong>Live diária Seg–Sex</strong>, sempre com a responsável “invertida” do vídeo.)
+        </div>
+
+        <div class="note ok">
+          <strong>Observação:</strong> Janeiro/2026 termina em <strong>31/01</strong> (sábado). Como o plano é <strong>Seg–Sex</strong>, o último dia útil do mês é <strong>30/01/2026</strong>.
+        </div>
+      </div>
+
+      <div style="overflow:auto; max-height: 70vh;">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:140px;">Data</th>
+              <th style="width:120px;">Dia</th>
+              <th style="width:210px;">Vídeo (responsável)</th>
+              <th style="width:210px;">Live (responsável)</th>
+              <th style="width:420px;">Observações (preencher fora do HTML)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>07/01/2026</strong></td><td>Quarta</td><td><strong>Bia</strong></td><td><strong>Lourena</strong></td><td>—</td></tr>
+            <tr><td><strong>08/01/2026</strong></td><td>Quinta</td><td><strong>Lourena</strong></td><td><strong>Bia</strong></td><td>—</td></tr>
+            <tr><td><strong>09/01/2026</strong></td><td>Sexta</td><td><strong>Bia</strong></td><td><strong>Lourena</strong></td><td>—</td></tr>
+
+            <tr><td><strong>12/01/2026</strong></td><td>Segunda</td><td><strong>Lourena</strong></td><td><strong>Bia</strong></td><td>—</td></tr>
+            <tr><td><strong>13/01/2026</strong></td><td>Terça</td><td><strong>Bia</strong></td><td><strong>Lourena</strong></td><td>—</td></tr>
+            <tr><td><strong>14/01/2026</strong></td><td>Quarta</td><td><strong>Lourena</strong></td><td><strong>Bia</strong></td><td>—</td></tr>
+            <tr><td><strong>15/01/2026</strong></td><td>Quinta</td><td><strong>Bia</strong></td><td><strong>Lourena</strong></td><td>—</td></tr>
+            <tr><td><strong>16/01/2026</strong></td><td>Sexta</td><td><strong>Lourena</strong></td><td><strong>Bia</strong></td><td>—</td></tr>
+
+            <tr><td><strong>19/01/2026</strong></td><td>Segunda</td><td><strong>Bia</strong></td><td><strong>Lourena</strong></td><td>—</td></tr>
+            <tr><td><strong>20/01/2026</strong></td><td>Terça</td><td><strong>Lourena</strong></td><td><strong>Bia</strong></td><td>—</td></tr>
+            <tr><td><strong>21/01/2026</strong></td><td>Quarta</td><td><strong>Bia</strong></td><td><strong>Lourena</strong></td><td>—</td></tr>
+            <tr><td><strong>22/01/2026</strong></td><td>Quinta</td><td><strong>Lourena</strong></td><td><strong>Bia</strong></td><td>—</td></tr>
+            <tr><td><strong>23/01/2026</strong></td><td>Sexta</td><td><strong>Bia</strong></td><td><strong>Lourena</strong></td><td>—</td></tr>
+
+            <tr><td><strong>26/01/2026</strong></td><td>Segunda</td><td><strong>Lourena</strong></td><td><strong>Bia</strong></td><td>—</td></tr>
+            <tr><td><strong>27/01/2026</strong></td><td>Terça</td><td><strong>Bia</strong></td><td><strong>Lourena</strong></td><td>—</td></tr>
+            <tr><td><strong>28/01/2026</strong></td><td>Quarta</td><td><strong>Lourena</strong></td><td><strong>Bia</strong></td><td>—</td></tr>
+            <tr><td><strong>29/01/2026</strong></td><td>Quinta</td><td><strong>Bia</strong></td><td><strong>Lourena</strong></td><td>—</td></tr>
+            <tr><td><strong>30/01/2026</strong></td><td>Sexta</td><td><strong>Lourena</strong></td><td><strong>Bia</strong></td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===================== ROTEIROS (COLAPSÁVEL) ===================== -->
+    <section id="roteiros" class="card anchor">
+      <div class="head">
+        <h2>Roteiros dos Vídeos (por data)</h2>
+        <span class="pill">Clique para abrir</span>
+      </div>
+
+      <div class="content">
+        <p class="sub" style="margin:0">
+          Abaixo estão os roteiros (Gancho / Desenvolvimento / CTA) organizados por data.
+        </p>
+
+        <details>
+          <summary>07/01 (Quarta) — Vídeo: Bia • Live: Lourena — “Por que blusa de poliamida virou febre?”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Você sabe por que <strong>TODO MUNDO</strong> está trocando as blusas por essa aqui?”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>“Isso aqui é poliamida. Não marca, não esquenta e se ajusta ao corpo sem apertar. É por isso que virou febre.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Já tem na minha loja, link na sacolinha.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>08/01 (Quinta) — Vídeo: Lourena • Live: Bia — “Olha o caimento dessa blusa no corpo”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Se mexe comigo e olha o caimento dessa blusa.”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>(Mostra movimentos) “Ela acompanha o corpo sem subir, sem apertar e fica lisa. Conforto real pra rotina.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Link na sacolinha pra garantir a sua.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>09/01 (Sexta) — Vídeo: Bia • Live: Lourena — “Olha isso antes de comprar sua próxima blusa…”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Olha isso antes de comprar sua próxima blusa…”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>(Mostra o tecido e puxa) “Ela estica, volta ao normal e não fica transparente. Zero desconforto.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Quer ver as cores? Link na sacolinha.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>12/01 (Segunda) — Vídeo: Lourena • Live: Bia — “Troquei só a blusa e olha isso…”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Troquei só a blusa e olha isso…”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>(Look comum → troca) “O look muda completamente quando o tecido tem caimento de verdade. Poliamida valoriza sem esforço.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Compra pela sacolinha. Tá aqui embaixo.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>13/01 (Terça) — Vídeo: Bia • Live: Lourena — “3 dúvidas que mais me perguntam sobre essa blusa”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“3 dúvidas rápidas sobre essa blusa de poliamida:”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>“1) É transparente? Não. 2) Marca? Não. 3) Como escolher tamanho? Pela medida de busto — tá na tabela.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Tudo explicado na sacolinha. Compra por lá.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>14/01 (Quarta) — Vídeo: Lourena • Live: Bia — “Últimas unidades / últimas cores”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Últimas unidades dessa blusa. Sério.”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>“As cores que mais saem estão quase zerando. Depois só no próximo lote.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Compra agora pela sacolinha.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>15/01 (Quinta) — Vídeo: Bia • Live: Lourena — “Blusa comum VS Poliamida”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Blusa comum VS poliamida. Qual você escolheria?”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>(Texto na tela) “Comum: marca/esquenta. Poliamida: lisa/fresca.” Mostra rápido no corpo.</div><br>
+            <span class="lbl">CTA</span>
+            <div>“A melhor tá na sacolinha.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>16/01 (Sexta) — Vídeo: Lourena • Live: Bia — “A mesma blusa, dois looks diferentes”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“A mesma blusa, dois looks totalmente diferentes.”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>(Troca rápida) “Casual durante o dia, elegante à noite. Uma peça que resolve sua vida.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Link na sacolinha pra garantir a sua.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>19/01 (Segunda) — Vídeo: Bia • Live: Lourena — “ASMR do tecido + benefício”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Se você ama esse tipo de vídeo, escuta isso…”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>(Som do tecido) “Macia, leve, fresca. E o melhor: não fica transparente.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Tá na sacolinha. Dá uma olhada.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>20/01 (Terça) — Vídeo: Lourena • Live: Bia — “Quem usa poliamida nunca mais volta”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Quem usa poliamida nunca mais quer outra blusa.”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>“Porque não esquenta, não marca e valoriza o corpo de verdade. É conforto + beleza.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Experimenta. Tá na sacolinha.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>21/01 (Quarta) — Vídeo: Bia • Live: Lourena — “Como escolher o tamanho certo (sem errar)”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Quer acertar o tamanho na primeira compra?”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>“Olha a tabela pela medida do busto. Como o tecido tem elasticidade, veste super bem sem apertar.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Tabela e detalhes na sacolinha.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>22/01 (Quinta) — Vídeo: Lourena • Live: Bia — “Se esse vídeo apareceu pra você…”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Se esse vídeo apareceu pra você…”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>“É porque você merece uma blusa que não marca, é fresca e combina com tudo. Essa aqui resolve.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Corre na sacolinha e escolhe a sua.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>23/01 (Sexta) — Vídeo: Bia • Live: Lourena — “3 motivos pra essa blusa valer cada centavo”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“3 motivos pra essa blusa valer cada centavo.”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>“1) Não marca. 2) Não esquenta. 3) Dura muito e não perde forma.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Tá na sacolinha. Escolhe tua cor.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>26/01 (Segunda) — Vídeo: Lourena • Live: Bia — “Essa é a blusa mais vendida da loja”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Essa é a blusa mais vendida da loja. Quer ver por quê?”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>“Caimento perfeito, confortável, não marca e te deixa pronta em minutos. É a peça curinga.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Garante a sua agora na sacolinha.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>27/01 (Terça) — Vídeo: Bia • Live: Lourena — “Vou testar essa blusa sem dó”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Vou testar essa blusa sem dó agora.”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>(Estica/dobra) “E mesmo assim ela volta pro lugar e continua linda. Isso é qualidade de verdade.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Disponível no TikTok Shop. Sacolinha.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>28/01 (Quarta) — Vídeo: Lourena • Live: Bia — “Se você odeia roupa quente…”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Se você odeia roupa quente, presta atenção…”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>“Essa poliamida é leve e respirável. Você fica confortável o dia todo, sem sufoco.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Corre na sacolinha.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>29/01 (Quinta) — Vídeo: Bia • Live: Lourena — “Me perguntaram isso aqui…” (responder comentário)</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“Me perguntaram isso aqui e eu vou responder sem enrolação…”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>“Sim, veste bem por causa da elasticidade. Pra acertar, olha a tabela pela medida do busto.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Tá tudo certinho na sacolinha.”</div>
+          </div>
+        </details>
+
+        <details>
+          <summary>30/01 (Sexta) — Vídeo: Lourena • Live: Bia — “As cores mais pedidas estão acabando”</summary>
+          <div class="roteiro">
+            <span class="lbl">Gancho</span>
+            <div>“As cores que vocês mais pedem estão quase acabando…”</div><br>
+            <span class="lbl">Desenvolvimento</span>
+            <div>“Depois só no próximo lote. Se você quer a sua, é melhor garantir agora.”</div><br>
+            <span class="lbl">CTA</span>
+            <div>“Compra agora pela sacolinha.”</div>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <footer>
+      ✅ Pronto: bonificação fixa + agenda datada (07 ao fim do mês) + lives diárias (Seg–Sex) com intercalação.
+    </footer>
+
+  </div>
+</body>
+</html>
